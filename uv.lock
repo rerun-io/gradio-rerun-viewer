@@ -324,7 +324,6 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama", marker = "os_name == 'nt'" },
     { name = "importlib-metadata", version = "9.0.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10.2'" },
-    { name = "importlib-metadata", version = "10.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_version < '0'" },
     { name = "packaging" },
     { name = "pyproject-hooks" },
     { name = "tomli", marker = "python_full_version < '3.11'" },
@@ -848,7 +847,7 @@ wheels = [
 
 [[package]]
 name = "gradio-rerun"
-version = "0.47.0a1"
+version = "0.46.1"
 source = { editable = "." }
 dependencies = [
     { name = "gradio" },
@@ -880,7 +879,7 @@ requires-dist = [
     { name = "gradio", specifier = ">=6.0.0" },
     { name = "opencv-python" },
     { name = "opencv-python", marker = "extra == 'dev'", specifier = ">=4.10.0" },
-    { name = "rerun-sdk", specifier = "==0.46.0" },
+    { name = "rerun-sdk", specifier = "==0.46.1" },
     { name = "twine", specifier = ">=6.1.0" },
     { name = "twine", marker = "extra == 'dev'" },
 ]
@@ -3037,7 +3036,7 @@ wheels = [
 
 [[package]]
 name = "rerun-sdk"
-version = "0.46.0"
+version = "0.46.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -3052,10 +3051,10 @@ dependencies = [
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/de/58bce7bc1ba37391b7a7477ac9ce53d9f757d133aa10d63bf40ea67a2fd3/rerun_sdk-0.46.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:58e22bd64794f6bd507ea371e47acf6edec341a5d8227d75e4658dde9bf032f3", size = 167066990, upload-time = "2026-12-10T17:47:52.979Z" },
-    { url = "https://files.pythonhosted.org/packages/92/f9/90ce944460e64d89969fd9f60b44db001e963ee18a415b23281803edb47d/rerun_sdk-0.46.0-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:13257efa93edea12dfc80b79ea2e190db23843c4226e739b490780be6701554f", size = 181327300, upload-time = "2026-12-10T17:48:02.226Z" },
-    { url = "https://files.pythonhosted.org/packages/45/26/072d184e3f6f7efaf79afb7ca4a9ce4774121c880ee0c8c05e72b319afee/rerun_sdk-0.46.0-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:bec549328ecb6e9482dd414d0bcf8e29be794c0748895d2d05d3fb2decc8ea90", size = 185705338, upload-time = "2026-12-10T17:48:10.545Z" },
-    { url = "https://files.pythonhosted.org/packages/d3/6f/75793ef1a97a181787b9a97f4acb2fe89fb10bb1ad62359b010e5d663ba0/rerun_sdk-0.46.0-cp310-abi3-win_amd64.whl", hash = "sha256:9fd50e6fb0eb3af6da37fae84ed6eeedc12f713d670c1b65df3a2882447fff6d", size = 161596759, upload-time = "2026-12-10T17:48:16.702Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/7a/2a06f323734284f7178830c2d7336ab08daabf3057e8bbe4d07bbd55b53f/rerun_sdk-0.46.1-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:caa4f72fff94175d7e341c0e736d080f21390a08e874b5fa7aa67b0e74c628bf", size = 167068038, upload-time = "2026-12-11T15:53:38.033Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/fc/4b763936e829698f44e59de73eb746245784ccdcbdf84bad2588ce3ca9aa/rerun_sdk-0.46.1-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:44e6ac44c51d938faf106c7c7b08f4245e523801d8c635310643a08453e5664b", size = 181329400, upload-time = "2026-12-11T15:53:46.541Z" },
+    { url = "https://files.pythonhosted.org/packages/45/a1/c0fcc3e716a772c7569acc8ac73447524c6ae2cb5b69a594001294d3a7fe/rerun_sdk-0.46.1-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:37204db80129e99534648adb9893e3231008b9b1187fbd4673f081b05a0b3eec", size = 185698714, upload-time = "2026-12-11T15:53:54.775Z" },
+    { url = "https://files.pythonhosted.org/packages/56/49/38eee5bec8ebd41a81c805a4426940edb33891aa03f7f334b450998e0924/rerun_sdk-0.46.1-cp310-abi3-win_amd64.whl", hash = "sha256:83b4c420b69cae811ec8a28fc8897cc00e25738489786dfa24eeb9edb4470e7f", size = 161598968, upload-time = "2026-12-11T15:54:01.366Z" },
 ]
 
 [[package]]
