@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 from collections.abc import Mapping
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from inspect import signature
 
 import numpy as np
@@ -33,7 +33,7 @@ class SetTimeTest(unittest.TestCase):
     def test_temporal_values_are_converted_to_nanoseconds(self) -> None:
         duration = self.command(set_time("elapsed", duration=1.5, play=True))
         timestamp = self.command(
-            set_time("capture_time", timestamp=datetime(1970, 1, 1, tzinfo=UTC)),
+            set_time("capture_time", timestamp=datetime(1970, 1, 1, tzinfo=timezone.utc)),
         )
 
         self.assertEqual(duration["time"], "1500000000")
