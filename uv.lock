@@ -847,7 +847,7 @@ wheels = [
 
 [[package]]
 name = "gradio-rerun"
-version = "0.46.1"
+version = "0.47.0a1"
 source = { editable = "." }
 dependencies = [
     { name = "gradio" },
